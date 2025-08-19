@@ -1,5 +1,5 @@
 [package]
-name = "discord-reimu-hakurei-bot"
+name = "discord-reimu-bot"
 version = "0.1.0"
 edition = "2021" #This is a stable version, 2025 is not yet stable
 
