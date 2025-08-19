@@ -1,9 +1,11 @@
-FROM rust:slim AS build
+FROM rust:slim 
+
+# what is "AS build" ?
 
 WORKDIR /reimu
 
-COPY app/* .
+COPY app/ .
 
 RUN cargo build --release
 
-CMD [".target/release/discord-reimu-bot"]
+CMD ["./target/release/discord-reimu-bot"]
